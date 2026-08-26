@@ -75,3 +75,5 @@ pulsecheck/
 ├── style.css
 ├── script.js
 └── README.md
+## USE OF AI
+This project contains the use of AI in the JavaScript file as i was having doubts and confusion in it so made the JavaScriptfrom line 69 to line 118 by AI. 
